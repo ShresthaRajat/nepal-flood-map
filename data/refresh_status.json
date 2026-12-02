@@ -1,7 +1,7 @@
 {
  "dry_run": false,
  "failures": [],
- "finished": "2026-12-01T00:06:42+00:00",
+ "finished": "2026-12-02T08:35:40+00:00",
  "git": {},
  "hdx": {
   "changed": false,
@@ -9,7 +9,7 @@
    "hot_flood_npl": {
     "basis": "fingerprint matches",
     "changed": false,
-    "checked_at": "2026-11-30T23:56:27+00:00",
+    "checked_at": "2026-12-02T08:27:39+00:00",
     "dataset": "hot_flood_npl",
     "fingerprint": "4d7e13f44f56ff3a",
     "metadata_modified": "2026-11-24T00:04:43.055546",
@@ -20,7 +20,7 @@
    "hot_flood_npl_corridor": {
     "basis": "fingerprint matches",
     "changed": false,
-    "checked_at": "2026-11-30T23:56:27+00:00",
+    "checked_at": "2026-12-02T08:27:39+00:00",
     "dataset": "hot_flood_npl_corridor",
     "fingerprint": "c79d3678aa967dc4",
     "metadata_modified": "2026-10-22T09:54:49.612267",
@@ -44,11 +44,11 @@
   "sitrep",
   "imagery"
  ],
- "started": "2026-11-30T23:56:27+00:00",
+ "started": "2026-12-02T08:27:39+00:00",
  "steps": {
   "admin_ward": {
    "detail": {},
-   "duration_s": 5.6,
+   "duration_s": 3.7,
    "exit_code": 0,
    "note": "",
    "status": "ok"
@@ -62,7 +62,7 @@
   },
   "ems": {
    "detail": {},
-   "duration_s": 0.4,
+   "duration_s": 0.3,
    "exit_code": 0,
    "note": "",
    "status": "ok"
@@ -105,7 +105,7 @@
     ],
     "removed": []
    },
-   "duration_s": 0.2,
+   "duration_s": 0.1,
    "exit_code": 0,
    "note": "matches app/app.js",
    "status": "ok"
@@ -131,17 +131,17 @@
    "detail": {
     "initialised": false,
     "layers_added": [
-     "post_s2_20261130"
+     "post_s2_20261202"
     ]
    },
-   "duration_s": 110.5,
+   "duration_s": 34.6,
    "exit_code": 0,
    "note": "+1 layers",
    "status": "ok"
   },
   "road_status": {
    "detail": {},
-   "duration_s": 6.4,
+   "duration_s": 3.8,
    "exit_code": 0,
    "note": "",
    "status": "ok"
@@ -156,17 +156,17 @@
      "eng": null,
      "nep": null
     },
-    "reports_age_days": 72,
+    "reports_age_days": 74,
     "reports_as_of": "2026-09-19"
    },
-   "duration_s": 477.5,
+   "duration_s": 430.1,
    "exit_code": 0,
    "note": "",
    "status": "ok"
   },
   "waterways": {
    "detail": {},
-   "duration_s": 11.8,
+   "duration_s": 7.6,
    "exit_code": 0,
    "note": "",
    "status": "ok"
