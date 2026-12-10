@@ -1,7 +1,7 @@
 {
  "dry_run": false,
  "failures": [],
- "finished": "2026-12-08T22:22:48+00:00",
+ "finished": "2026-12-10T01:26:18+00:00",
  "git": {},
  "hdx": {
   "changed": false,
@@ -9,7 +9,7 @@
    "hot_flood_npl": {
     "basis": "fingerprint matches",
     "changed": false,
-    "checked_at": "2026-12-08T22:14:11+00:00",
+    "checked_at": "2026-12-10T01:17:19+00:00",
     "dataset": "hot_flood_npl",
     "fingerprint": "4d7e13f44f56ff3a",
     "metadata_modified": "2026-11-24T00:04:43.055546",
@@ -20,7 +20,7 @@
    "hot_flood_npl_corridor": {
     "basis": "fingerprint matches",
     "changed": false,
-    "checked_at": "2026-12-08T22:14:11+00:00",
+    "checked_at": "2026-12-10T01:17:19+00:00",
     "dataset": "hot_flood_npl_corridor",
     "fingerprint": "c79d3678aa967dc4",
     "metadata_modified": "2026-10-22T09:54:49.612267",
@@ -44,11 +44,11 @@
   "sitrep",
   "imagery"
  ],
- "started": "2026-12-08T22:14:11+00:00",
+ "started": "2026-12-10T01:17:19+00:00",
  "steps": {
   "admin_ward": {
    "detail": {},
-   "duration_s": 3.4,
+   "duration_s": 4.4,
    "exit_code": 0,
    "note": "",
    "status": "ok"
@@ -122,7 +122,7 @@
   },
   "hydropower": {
    "detail": {},
-   "duration_s": 0.1,
+   "duration_s": 0.2,
    "exit_code": 0,
    "note": "",
    "status": "ok"
@@ -130,16 +130,18 @@
   "imagery": {
    "detail": {
     "initialised": false,
-    "layers_added": []
+    "layers_added": [
+     "post_s2_20261209"
+    ]
    },
-   "duration_s": 10.3,
+   "duration_s": 52.2,
    "exit_code": 0,
-   "note": "+0 layers",
+   "note": "+1 layers",
    "status": "ok"
   },
   "road_status": {
    "detail": {},
-   "duration_s": 3.5,
+   "duration_s": 4.7,
    "exit_code": 0,
    "note": "",
    "status": "ok"
@@ -154,17 +156,17 @@
      "eng": null,
      "nep": null
     },
-    "reports_age_days": 80,
+    "reports_age_days": 82,
     "reports_as_of": "2026-09-19"
    },
-   "duration_s": 489.6,
+   "duration_s": 465.1,
    "exit_code": 0,
    "note": "",
    "status": "ok"
   },
   "waterways": {
    "detail": {},
-   "duration_s": 7.7,
+   "duration_s": 9.7,
    "exit_code": 0,
    "note": "",
    "status": "ok"
