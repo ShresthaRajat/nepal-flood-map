@@ -1,7 +1,7 @@
 {
  "dry_run": false,
  "failures": [],
- "finished": "2026-12-16T05:07:58+00:00",
+ "finished": "2026-12-16T20:18:50+00:00",
  "git": {},
  "hdx": {
   "changed": false,
@@ -9,7 +9,7 @@
    "hot_flood_npl": {
     "basis": "fingerprint matches",
     "changed": false,
-    "checked_at": "2026-12-16T04:57:38+00:00",
+    "checked_at": "2026-12-16T20:10:33+00:00",
     "dataset": "hot_flood_npl",
     "fingerprint": "4d7e13f44f56ff3a",
     "metadata_modified": "2026-11-24T00:04:43.055546",
@@ -20,7 +20,7 @@
    "hot_flood_npl_corridor": {
     "basis": "fingerprint matches",
     "changed": false,
-    "checked_at": "2026-12-16T04:57:38+00:00",
+    "checked_at": "2026-12-16T20:10:33+00:00",
     "dataset": "hot_flood_npl_corridor",
     "fingerprint": "c79d3678aa967dc4",
     "metadata_modified": "2026-10-22T09:54:49.612267",
@@ -44,11 +44,11 @@
   "sitrep",
   "imagery"
  ],
- "started": "2026-12-16T04:57:38+00:00",
+ "started": "2026-12-16T20:10:33+00:00",
  "steps": {
   "admin_ward": {
    "detail": {},
-   "duration_s": 5.7,
+   "duration_s": 4.3,
    "exit_code": 0,
    "note": "",
    "status": "ok"
@@ -62,7 +62,7 @@
   },
   "ems": {
    "detail": {},
-   "duration_s": 0.4,
+   "duration_s": 0.3,
    "exit_code": 0,
    "note": "",
    "status": "ok"
@@ -130,18 +130,16 @@
   "imagery": {
    "detail": {
     "initialised": false,
-    "layers_added": [
-     "post_s2_20261215"
-    ]
+    "layers_added": []
    },
-   "duration_s": 103.7,
+   "duration_s": 10.0,
    "exit_code": 0,
-   "note": "+1 layers",
+   "note": "+0 layers",
    "status": "ok"
   },
   "road_status": {
    "detail": {},
-   "duration_s": 6.5,
+   "duration_s": 4.7,
    "exit_code": 0,
    "note": "",
    "status": "ok"
@@ -159,14 +157,14 @@
     "reports_age_days": 88,
     "reports_as_of": "2026-09-19"
    },
-   "duration_s": 489.3,
+   "duration_s": 465.4,
    "exit_code": 0,
    "note": "",
    "status": "ok"
   },
   "waterways": {
    "detail": {},
-   "duration_s": 11.4,
+   "duration_s": 9.5,
    "exit_code": 0,
    "note": "",
    "status": "ok"
