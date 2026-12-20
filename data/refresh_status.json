@@ -1,7 +1,7 @@
 {
  "dry_run": false,
  "failures": [],
- "finished": "2026-12-19T15:50:02+00:00",
+ "finished": "2026-12-20T16:08:00+00:00",
  "git": {},
  "hdx": {
   "changed": false,
@@ -9,7 +9,7 @@
    "hot_flood_npl": {
     "basis": "fingerprint matches",
     "changed": false,
-    "checked_at": "2026-12-19T15:41:50+00:00",
+    "checked_at": "2026-12-20T15:57:30+00:00",
     "dataset": "hot_flood_npl",
     "fingerprint": "4d7e13f44f56ff3a",
     "metadata_modified": "2026-11-24T00:04:43.055546",
@@ -20,7 +20,7 @@
    "hot_flood_npl_corridor": {
     "basis": "fingerprint matches",
     "changed": false,
-    "checked_at": "2026-12-19T15:41:50+00:00",
+    "checked_at": "2026-12-20T15:57:30+00:00",
     "dataset": "hot_flood_npl_corridor",
     "fingerprint": "c79d3678aa967dc4",
     "metadata_modified": "2026-10-22T09:54:49.612267",
@@ -44,11 +44,11 @@
   "sitrep",
   "imagery"
  ],
- "started": "2026-12-19T15:41:50+00:00",
+ "started": "2026-12-20T15:57:30+00:00",
  "steps": {
   "admin_ward": {
    "detail": {},
-   "duration_s": 6.2,
+   "duration_s": 6.1,
    "exit_code": 0,
    "note": "",
    "status": "ok"
@@ -130,16 +130,18 @@
   "imagery": {
    "detail": {
     "initialised": false,
-    "layers_added": []
+    "layers_added": [
+     "post_s2_20261220"
+    ]
    },
-   "duration_s": 2.5,
+   "duration_s": 105.0,
    "exit_code": 0,
-   "note": "+0 layers",
+   "note": "+1 layers",
    "status": "ok"
   },
   "road_status": {
    "detail": {},
-   "duration_s": 6.2,
+   "duration_s": 6.3,
    "exit_code": 0,
    "note": "",
    "status": "ok"
@@ -154,17 +156,17 @@
      "eng": null,
      "nep": null
     },
-    "reports_age_days": 91,
+    "reports_age_days": 92,
     "reports_as_of": "2026-09-19"
    },
-   "duration_s": 464.9,
+   "duration_s": 499.1,
    "exit_code": 0,
    "note": "",
    "status": "ok"
   },
   "waterways": {
    "detail": {},
-   "duration_s": 10.4,
+   "duration_s": 10.8,
    "exit_code": 0,
    "note": "",
    "status": "ok"
