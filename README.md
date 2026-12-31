@@ -41,6 +41,31 @@ Layout:
 - `tools/` — reproducible build scripts, including `imagery_watch.py` (6-hourly scan for new scenes; see
   docs/ARCHITECTURE.md)
 
+## Run it locally
+
+The site is static, with no build step and no npm dependencies. It needs a server that supports
+HTTP Range requests (PMTiles is read by byte range), so use the one in the repo:
+
+    git clone --depth 1 https://github.com/ShresthaRajat/nepal-flood-map.git
+    cd nepal-flood-map
+    python3 tools/serve.py          # http://127.0.0.1:1111/index.html
+    python3 tools/serve.py 8080     # or another port
+
+The imagery tiles are committed to the repo, so even a shallow clone is a large download.
+
+## Built with
+
+- MapLibre GL JS 6.8.0 and pmtiles 4.5.0, loaded from unpkg
+- Plain HTML, CSS and JavaScript
+- Python and GDAL for the data and tile pipeline
+- GitHub Actions for refreshes, GitHub Pages for hosting
+
+## Status
+
+Maintained as of December 2026. A daily job re-runs the automatable parts of the data pipeline
+([docs/DAILY_REFRESH.md](docs/DAILY_REFRESH.md)) and an hourly job refreshes the ground evidence
+snapshot. Some figures, such as casualty numbers, are transcribed by hand and can lag.
+
 ## Licensing
 
 The code in this repository (`index.html`, `app/`, `tools/`, `docs/`) is MIT
