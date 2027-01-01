@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30",
+ "generated": "2027-01-01",
  "grid_note": "Re-tiled from the trisuli-flood-map world-pixel grid (equirectangular, lon=84.52+1.08*wx/36169, lat=28.45-0.75*wy/28011) to Web Mercator XYZ with GDAL; registration preserved.",
  "layers": [
   {
@@ -1775,6 +1775,37 @@
     "S2C_45RTM_20261230_0_L2A",
     "S2C_45RUL_20261230_1_L2A",
     "S2C_45RUM_20261230_0_L2A"
+   ]
+  },
+  {
+   "id": "post_s2_20270101",
+   "label": "1 Jan 2027 · Sentinel-2 10 m",
+   "side": "post",
+   "date": "2027-01-01",
+   "sensor": "Sentinel-2",
+   "provider": "ESA Copernicus / AWS open data",
+   "gsd_m": 10,
+   "bounds": [
+    84.375,
+    27.683528,
+    85.78125,
+    28.613459
+   ],
+   "minzoom": 8,
+   "maxzoom": 14,
+   "tiles": "tiles/post_s2_20270101/{z}/{x}/{y}.webp",
+   "attribution": "© ESA Copernicus Sentinel data 2026",
+   "coverage": "corridor",
+   "size_mb": 38.3,
+   "added_by": "imagery_watch",
+   "source_ids": [
+    "S2A_45RTL_20270101_0_L2A",
+    "S2A_45RTM_20270101_0_L2A",
+    "S2A_45RUL_20270101_2_L2A",
+    "S2A_45RUM_20270101_2_L2A",
+    "S2B_45RUL_20270101_1_L2A",
+    "S2B_45RUM_20270101_0_L2A",
+    "S2B_45RUM_20270101_1_L2A"
    ]
   }
  ],
